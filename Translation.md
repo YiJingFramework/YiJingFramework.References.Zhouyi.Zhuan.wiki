@@ -20,17 +20,15 @@ The translation files can be downloaded [here](https://github.com/YiJingFramewor
 
 We will appreciate it if you can help provide and correct the translations. Feel free to contact us in [Issues](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi.Zhuan.translations/issues) and [new pull requests](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi.Zhuan.translations/pulls) for the translations.
 
-> The Translation File Packer is under development so the following content is not in line with the actual situation.
-
 A chinese translation is attached in the zip file of the translation file packer, you can just edit it to make your own translation. Comments and trailing commas are accepted.
 
 # Translation File Packer
 
-The translation file packer, which can be found in the [Releases](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi/releases), may help minimize the translation file by removing the comments and useless characters, as well as check whether there are missing items or other mistakes in the translation file.
+The translation file packer, which can be found in the [Releases](https://github.com/YiJingFramework/YiJingFramework.References.Zhouyi.Zhuan/releases), may help minimize the translation file by removing the comments and useless characters, as well as check whether there are missing items or other mistakes in the translation file.
 
 The packer is built against .NET 5, which means that it almost support every system, but you have to install its runtime first.
 
-To use the packer, just enter `dotnet TranslationFilePacker.dll <InputFile> <OutputFile>` in a command-line shell. For example, `dotnet TranslationFilePacker.dll mytranslation.json out.json` will try packing the `mytranslation.json` in this current directory and write into `out.json`.
+To use the packer, just enter `dotnet TranslationFilePacker.dll <Type ('t'=tuan, 'x'=xiang)> <InputFile> <OutputFile>` in a command-line shell. For example, `dotnet TranslationFilePacker.dll x mytranslation.json out.json` will try packing the `mytranslation.json` in this current directory as translation for Xiangzhuan and write into `out.json`.
 
 And make sure that the packer you are using meets the package version.
 
